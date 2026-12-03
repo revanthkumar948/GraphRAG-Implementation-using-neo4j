@@ -1,0 +1,30 @@
+[project]
+name = "graphrag-implementation-using-neo4j"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Revanth Kumar", email = "revanthkumar948@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-experimental>=0.4.2",
+    "langchain-gemini>=0.1.1",
+    "langchain-google-genai>=4.5.4",
+    "langchain-neo4j>=0.11.0",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.25",
+    "neo4j>=6.4.1",
+    "pymupdf>=2.2",
+    "tiktoken>=0.14.0",
+]
+
+[project.scripts]
+graphrag-implementation-using-neo4j = "graphrag_implementation_using_neo4j:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"

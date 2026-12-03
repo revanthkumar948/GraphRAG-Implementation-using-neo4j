@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-experimental
+langchain-google-genai
+langchain-text-splitters 
+langchain-neo4j
+neo4j
+pymupdf
+tiktoken
